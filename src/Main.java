@@ -5,6 +5,7 @@ void main() {
     // to see how IntelliJ IDEA suggests fixing it.
     IO.println("Homework 4");
     //note to self - bridge is orthogonal decoupling, mediator is orchestration. STOP WRITING MEDIATOR
+    //mediator = network switch, bridge = hyperdimensional CNC rails
     EmailChannel emailChannel = new EmailChannel();
     SMSChannel smsChannel = new SMSChannel();
     PushChannel pushChannel = new PushChannel();
